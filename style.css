@@ -1,0 +1,415 @@
+:root {
+    /* Colours */
+    --ivory: #FAF8F5;
+    --sand: #E7DFD5;
+    --taupe: #A99B8E;
+    --espresso: #59463D;
+    --dark-brown: #302A27;
+
+    /* Font families */
+    --heading-font: Georgia, serif;
+    --body-font: Arial, sans-serif;
+
+    /* Font sizes */
+    --h1-size: 48px;
+    --h2-size: 32px;
+    --greeting-size: 24px;
+    --body-size: 16px;
+    --small-size: 14px;
+
+    /* Spacing */
+    --section-padding: 60px;
+    --item-gap: 20px;
+    --border-radius: 8px;
+}
+body {
+    background-color: var(--ivory);
+    color: var(--dark-brown);
+    font-family: var(--body-font);
+    font-size: var(--body-size);
+    margin: 0;
+    padding: 10px 20px;
+}
+
+/* Header */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--espresso);
+    color: var(--ivory);
+    padding: 20px;
+    border-radius: 8px;
+}
+
+header nav {
+    display: flex;
+    gap: 20px;
+}
+
+header a {
+    color: var(--ivory);
+}
+header nav a:hover {
+    color: var(--taupe);
+    text-decoration: underline;
+}
+
+/* Headings */
+
+h1, h2 {
+    font-family: var(--heading-font);
+    color: var(--dark-brown);
+    font-weight: 600;
+}
+
+h1 {
+    font-size: var(--h1-size);
+    text-align: center;
+}
+
+h2 {
+    font-size: var(--h2-size);
+}
+
+/* Hero section */
+
+.hero p {
+    margin: 0;
+}
+
+.hero {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 40px;
+    background-color: var(--ivory);
+    color: var(--espresso);
+    padding: 60px 40px;
+}
+
+.hero div {
+    max-width: 600px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+.hero h1 {
+    text-align: left;
+    color: var(--espresso);
+} 
+
+
+.hero img {
+    width: 300px;
+    height: auto;
+    border-radius: var(--border-radius);
+    flex-shrink: 0;
+    align-self: flex-start;
+}
+
+.resume-button {
+    background-color: var(--espresso);
+    color: var(--ivory);
+    padding: 12px 24px;
+    border-radius: var(--border-radius);
+}
+
+.resume-button:hover {
+    background-color: var(--dark-brown);
+    color: var(--ivory);
+}
+
+.hero-greeting{
+    font-size: var(--greeting-size)}
+
+/* About Me section */
+
+.about-me h2 {
+    width: 180px;
+    flex-shrink: 0;
+    margin: 0;
+    text-align: left;
+    white-space: nowrap;
+    color: var(--espresso);
+}
+
+
+.about-me .main-statement {
+    font-weight: bold;
+    font-style: italic;
+}
+
+.about-me {
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 30px;
+    background-color: var(--sand);
+    color: var(--espresso);
+    padding: 15px 30px 15px;
+    border-radius: var(--border-radius);
+}
+
+.about-me div {
+    max-width: 600px;
+}
+
+.about-me p:last-child {
+    margin-bottom: 0;
+}
+
+/* Business Skills section */
+
+.business-skills {
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 30px;
+    background-color: var(--ivory);
+    color: var(--espresso);
+    padding: 15px 30px;
+    border-radius: var(--border-radius);
+}
+.business-skills h2 {
+    width: 180px;
+    flex-shrink: 0;
+    margin: 0;
+    white-space: nowrap;
+    font-size: var(--greeting-size);
+    color: var(--espresso);
+}
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    flex: 1;
+    font-size: var(--small-size);
+}
+.skills-grid .skill-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background-color: var(--sand);
+    padding: 12px;
+    border-radius: var(--border-radius);
+    min-height: 85px;
+}
+
+.skills-grid i {
+    font-size: 26px;
+    color: var(--espresso);
+    flex-shrink: 0;
+}
+.skills-grid p {
+    margin: 0;
+    font-size: 12px;
+}
+
+/* Technical Skills */
+
+.technical-skills h2 {
+    width: 180px;
+    flex-shrink: 0;
+    margin: 0;
+    white-space: nowrap;
+    font-size: var(--greeting-size);
+    color: var(--espresso);
+}
+
+.technical-grid img {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+}
+
+.technical-grid {
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch;
+    gap: 20px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    margin-top: 15px;
+}
+
+.technical-skills {
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+    background-color: var(--ivory);
+    color: var(--espresso);
+    padding: 15px 30px;
+    border-radius: var(--border-radius);
+}
+
+.technical-grid .skill-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    background-color: var(--sand);
+    padding: 8px;
+    border-radius: var(--border-radius);
+    max-height: 120px;
+    margin: 0
+}
+
+.technical-grid {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 10px;
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    flex: 1;
+}
+
+/* Contact section */
+
+.contact {
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 30px;
+    background-color: var(--espresso);
+    color: var(--ivory);
+    padding: 15px 30px;
+    margin-top: 20px;
+    border-radius: var(--border-radius);
+}
+.contact h2 {
+    color: var(--ivory);
+    font-size: 24px;
+    width: 180px;
+    flex-shrink: 0;
+    white-space: nowrap;
+    margin: 0;
+}
+
+.contact p {
+    margin: 0 0 15px;
+}
+
+.contact nav {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 30px;
+}
+
+.contact a {
+    color: var(--ivory);
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.contact i {
+    font-size: 22px;
+}
+
+.contact a:hover {
+    color: var(--taupe);
+    text-decoration: underline;
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+
+    /* General styling */
+
+    body {
+        padding: 10px;
+    }
+
+    /* Header */
+
+    header {
+        padding: 15px;
+        gap: 10px;
+        flex-wrap: wrap;
+    }
+
+    header nav {
+        gap: 15px;
+    }
+
+    /* Hero section */
+
+    .hero {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+        padding: 20px;
+    }
+
+    .hero img {
+        width: 250px;
+        max-width: 100%;
+        align-self: center;
+    }
+
+    .hero div {
+        width: 100%;
+        gap: 15px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    /* Section layouts */
+
+    .about-me,
+    .business-skills,
+    .technical-skills,
+    .contact {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 15px;
+        padding: 15px;
+    }
+
+    /* Section headings */
+
+    .about-me h2,
+    .business-skills h2,
+    .technical-skills h2,
+    .contact h2 {
+        width: auto;
+        white-space: normal;
+        font-size: 24px;
+    }
+
+    /* Business Skills */
+
+    .skills-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    /* Technical Skills */
+
+    .technical-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 10px;
+    }
+
+    /* Contact section */
+
+    .contact nav {
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+}
